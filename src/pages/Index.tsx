@@ -8,6 +8,7 @@ import spareParts from "@/assets/spare-parts.jpg";
 import manpower from "@/assets/manpower.jpg";
 import engineering from "@/assets/engineering.jpg";
 import heavyDutyBg from "@/assets/heavy-duty-bg.png";
+import Gallery from "@/components/Gallery";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -191,6 +192,9 @@ const Index = () => {
           </div>
         </div>
       </section>
+
+      {/* Gallery */}
+      <Gallery />
 
       {/* Heavy Duty Equipment Banner */}
       <section className="relative py-28 md:py-36 overflow-hidden">
