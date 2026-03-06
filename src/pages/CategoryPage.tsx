@@ -3,8 +3,22 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 import luxuryCars from "@/assets/luxury-cars.jpg";
+import MercedesBenz from "@/assets/Mercedes-Benz.png";
+import lexus from "@/assets/Lexus.png";
+import bmw from "@/assets/BMW.png";
+import ford from "@/assets/Ford.png";
+import toyota from "@/assets/Toyota.png";
+import moreCars from "@/assets/more-cars.png";
 import spareParts from "@/assets/spare-parts.jpg";
+import japaneseParts from "@/assets/Japanese-Parts.png";
+import americanParts from "@/assets/American-Parts.png";
+import heavyParts from "@/assets/Heavy-Duty-Parts.png";
+import equipmentComponents from "@/assets/Equipment-Components.png";
 import manpower from "@/assets/manpower.jpg";
+import skilledLabour from "@/assets/skilled-labour.png";
+import unskilledLabour from "@/assets/unskilled-labour.png";
+import contractStaffing from "@/assets/contract-staffing.png";
+import projectTeams from "@/assets/project-teams.png";
 import engineering from "@/assets/engineering.jpg";
 
 const categoryData: Record<string, {
@@ -20,12 +34,12 @@ const categoryData: Record<string, {
     description: "We deal on all kinds of luxury affordable cars from top global brands. Whether you're looking for elegance, performance, or reliability — Bestarcon has the right vehicle for you.",
     heroImage: luxuryCars,
     items: [
-      { name: "Mercedes Benz", description: "Luxury sedans, SUVs, and coupes from Mercedes Benz. Timeless elegance meets modern engineering.", image: luxuryCars },
-      { name: "Lexus", description: "Premium Japanese luxury vehicles known for reliability and comfort. Wide range of models available.", image: luxuryCars },
-      { name: "BMW", description: "The ultimate driving machines. Performance, luxury, and innovation in every model.", image: luxuryCars },
-      { name: "Ford", description: "American engineering excellence. From trucks to SUVs, built tough for Nigerian roads.", image: luxuryCars },
-      { name: "Toyota", description: "The world's most reliable vehicles. From Camry to Land Cruiser — built to last.", image: luxuryCars },
-      { name: "And More", description: "We source vehicles from various brands to meet your specific requirements and budget.", image: luxuryCars },
+      { name: "Mercedes Benz", description: "Luxury sedans, SUVs, and coupes from Mercedes Benz. Timeless elegance meets modern engineering.", image: MercedesBenz },
+      { name: "Lexus", description: "Premium Japanese luxury vehicles known for reliability and comfort. Wide range of models available.", image: lexus },
+      { name: "BMW", description: "The ultimate driving machines. Performance, luxury, and innovation in every model.", image: bmw },
+      { name: "Ford", description: "American engineering excellence. From trucks to SUVs, built tough for Nigerian roads.", image: ford },
+      { name: "Toyota", description: "The world's most reliable vehicles. From Camry to Land Cruiser — built to last.", image: toyota },
+      { name: "And More", description: "We source vehicles from various brands to meet your specific requirements and budget.", image: moreCars },
     ],
   },
   "spare-parts": {
@@ -34,10 +48,10 @@ const categoryData: Record<string, {
     description: "We provide a comprehensive range of spare parts and equipment for Japanese & American vehicles, heavy duty machinery, and industrial equipment.",
     heroImage: spareParts,
     items: [
-      { name: "Japanese Vehicle Parts", description: "Genuine and aftermarket parts for Toyota, Honda, Nissan, Mitsubishi and other Japanese brands.", image: spareParts },
-      { name: "American Vehicle Parts", description: "Quality parts for Ford, Chevrolet, Jeep, and other American vehicle brands.", image: spareParts },
-      { name: "Heavy Duty Parts", description: "Parts for construction equipment, tractors, excavators, and heavy machinery.", image: engineering },
-      { name: "Equipment Components", description: "Industrial equipment components, hydraulic systems, engines, and transmission parts.", image: engineering },
+      { name: "Japanese Vehicle Parts", description: "Genuine and aftermarket parts for Toyota, Honda, Nissan, Mitsubishi and other Japanese brands.", image: japaneseParts },
+      { name: "American Vehicle Parts", description: "Quality parts for Ford, Chevrolet, Jeep, and other American vehicle brands.", image: americanParts },
+      { name: "Heavy Duty Parts", description: "Parts for construction equipment, tractors, excavators, and heavy machinery.", image: heavyParts },
+      { name: "Equipment Components", description: "Industrial equipment components, hydraulic systems, engines, and transmission parts.", image: equipmentComponents },
     ],
   },
   manpower: {
@@ -46,10 +60,10 @@ const categoryData: Record<string, {
     description: "We provide skilled and unskilled labour to foreign and local companies across Nigeria. Our workforce solutions are tailored to meet your project needs.",
     heroImage: manpower,
     items: [
-      { name: "Skilled Labour", description: "Experienced engineers, technicians, welders, electricians, and other skilled professionals.", image: manpower },
-      { name: "Unskilled Labour", description: "Reliable workforce for general duties, loading, cleaning, and other manual tasks.", image: manpower },
-      { name: "Contract Staffing", description: "Flexible staffing solutions for short-term and long-term contracts across industries.", image: manpower },
-      { name: "Project-Based Teams", description: "Complete project teams assembled for specific engineering and construction projects.", image: manpower },
+      { name: "Skilled Labour", description: "Experienced engineers, technicians, welders, electricians, and other skilled professionals.", image: skilledLabour },
+      { name: "Unskilled Labour", description: "Reliable workforce for general duties, loading, cleaning, and other manual tasks.", image: unskilledLabour },
+      { name: "Contract Staffing", description: "Flexible staffing solutions for short-term and long-term contracts across industries.", image: contractStaffing },
+      { name: "Project-Based Teams", description: "Complete project teams assembled for specific engineering and construction projects.", image: projectTeams },
     ],
   },
 };

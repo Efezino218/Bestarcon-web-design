@@ -57,8 +57,8 @@ const Footer = () => {
               <a href="tel:08036135713" className="flex items-center gap-2 text-sm opacity-70 hover:opacity-100 transition-opacity">
                 <Phone className="w-4 h-4 shrink-0" /> 08036135713
               </a>
-              <a href="mailto:admin@bestarcon.com" className="flex items-center gap-2 text-sm opacity-70 hover:opacity-100 transition-opacity">
-                <Mail className="w-4 h-4 shrink-0" /> admin@bestarcon.com
+              <a href="mailto:info@bestarcon.com" className="flex items-center gap-2 text-sm opacity-70 hover:opacity-100 transition-opacity">
+                <Mail className="w-4 h-4 shrink-0" /> info@bestarcon.com
               </a>
               <div className="flex items-start gap-2 text-sm opacity-70">
                 <MapPin className="w-4 h-4 shrink-0 mt-0.5" /> Nigeria

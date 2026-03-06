@@ -72,9 +72,9 @@ const Index = () => {
               Your Trusted Partner in{" "}
               <span className="text-accent">Integrated Services</span>
             </motion.h1>
-            <motion.p variants={fadeUp} custom={2} className="text-primary-foreground/80 text-lg md:text-xl leading-relaxed mb-8 max-w-lg">
+            {/* <motion.p variants={fadeUp} custom={2} className="text-primary-foreground/80 text-lg md:text-xl leading-relaxed mb-8 max-w-lg">
               Bestarcon delivers excellence in engineering services, automotive solutions, and manpower supply to foreign and local companies across Nigeria.
-            </motion.p>
+            </motion.p> */}
             <motion.div variants={fadeUp} custom={3} className="flex flex-wrap gap-4">
               <Link to="/services">
                 <Button variant="hero" size="lg" className="text-base px-8">

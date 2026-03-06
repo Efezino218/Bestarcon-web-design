@@ -51,11 +51,11 @@ const Testimonials = () => {
   };
 
   return (
-    <section className="relative py-20 md:py-28 overflow-hidden">
+    <section className="relative py-20 md:py-28 overflow-hidden mb-28">
       {/* Background image with overlay */}
       <div className="absolute inset-0">
         <img src={heroBanner} alt="" className="w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-b from-primary/85 via-primary/90 to-primary/85" />
+        <div className="absolute inset-0 bg-gradient-to-b" />
       </div>
 
       <div className="container relative z-10">

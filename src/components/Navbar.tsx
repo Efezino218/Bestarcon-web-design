@@ -35,9 +35,9 @@ const Navbar = () => {
               <Phone className="w-3.5 h-3.5" />
               08036135713
             </a>
-            <a href="mailto:admin@bestarcon.com" className="flex items-center gap-1.5 opacity-90 hover:opacity-100 transition-opacity">
+            <a href="mailto:info@bestarcon.com" className="flex items-center gap-1.5 opacity-90 hover:opacity-100 transition-opacity">
               <Mail className="w-3.5 h-3.5" />
-              admin@bestarcon.com
+              info@bestarcon.com
             </a>
           </div>
           <div className="flex items-center gap-4">

@@ -8,7 +8,7 @@ import { useToast } from "@/hooks/use-toast";
 
 const contactInfo = [
   { icon: Phone, label: "Phone", value: "08036135713", href: "tel:08036135713" },
-  { icon: Mail, label: "Email", value: "admin@bestarcon.com", href: "mailto:admin@bestarcon.com" },
+  { icon: Mail, label: "Email", value: "info@bestarcon.com", href: "mailto:info@bestarcon.com" },
   { icon: MapPin, label: "Location", value: "Nigeria" },
   { icon: Clock, label: "Hours", value: "Mon–Fri: 8AM – 6PM" },
 ];

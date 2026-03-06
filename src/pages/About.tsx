@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { CheckCircle, Award, Globe, Users } from "lucide-react";
 import aboutHero from "@/assets/about-hero.jpg";
-import manpower from "@/assets/manpower.jpg";
+import manpower from "@/assets/manpower2.png";
 
 const values = [
   { icon: Award, title: "Quality", description: "We deliver only top-quality products and services to strengthen our bond with customers." },
