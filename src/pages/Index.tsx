@@ -7,6 +7,7 @@ import luxuryCars from "@/assets/luxury-cars.jpg";
 import spareParts from "@/assets/spare-parts.jpg";
 import manpower from "@/assets/manpower.jpg";
 import engineering from "@/assets/engineering.jpg";
+import heavyDutyBg from "@/assets/heavy-duty-bg.png";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -188,6 +189,35 @@ const Index = () => {
               </motion.div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Heavy Duty Equipment Banner */}
+      <section className="relative py-28 md:py-36 overflow-hidden">
+        <div className="absolute inset-0">
+          <img src={heavyDutyBg} alt="Heavy duty equipment and parts" className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-primary/70" />
+        </div>
+        <div className="container relative z-10 text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="max-w-2xl mx-auto"
+          >
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary-foreground mb-5">
+              Heavy Duty Equipment & Parts
+            </h2>
+            <p className="text-primary-foreground/80 text-lg md:text-xl leading-relaxed mb-8">
+              We work closely with manufacturers to provide you with a large range of heavy duty equipment, tractors, spare parts, and components.
+            </p>
+            <Link to="/categories/spare-parts">
+              <Button variant="secondary" size="lg" className="text-base px-8 font-semibold">
+                View Parts & Equipment <ArrowRight className="w-4 h-4 ml-1" />
+              </Button>
+            </Link>
+          </motion.div>
         </div>
       </section>
 
